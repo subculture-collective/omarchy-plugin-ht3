@@ -3,7 +3,7 @@
 - `../../preview.png`: 1536 × 1024 edited preview, made with the built-in imagegen tool from a desktop capture of the installed plugin.
 - `controls.png`: 402 × 617 unretouched region capture of the connected popup.
 
-Captured on Kvant on October 5, 2026 UTC (October 4 in Chicago). The headset
+Captured on the development host on October 5, 2026 UTC (October 4 in Chicago). The headset
 was connected and reported 100% battery and 57% playback volume. The preview
 shows transparency mode; the close-up shows ANC. The EQ curve came from the
 headset. No control changes were made to prepare the media.
